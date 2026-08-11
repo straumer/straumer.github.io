@@ -11,13 +11,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="is"
-                href="https://veldi.net/is/flokkar/grein/"
+                hreflang="es"
+                href="https://veldi.net/es/categorias/articulo/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="es"
-                href="https://veldi.net/es/categorias/articulo/"
+                hreflang="is"
+                href="https://veldi.net/is/flokkar/grein/"
                 />
   </url><url>
     <loc>https://veldi.net/es/categorias/</loc>
@@ -29,13 +29,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="is"
-                href="https://veldi.net/is/flokkar/"
+                hreflang="es"
+                href="https://veldi.net/es/categorias/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="es"
-                href="https://veldi.net/es/categorias/"
+                hreflang="is"
+                href="https://veldi.net/is/flokkar/"
                 />
   </url><url>
     <loc>https://veldi.net/es/postes/construyamos-una-fortaleza-homelab-v1.0/</loc>
@@ -48,13 +48,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="is"
-                href="https://veldi.net/is/faerslur/byggjum-virki-homelab-v1.0/"
+                hreflang="es"
+                href="https://veldi.net/es/postes/construyamos-una-fortaleza-homelab-v1.0/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="es"
-                href="https://veldi.net/es/postes/construyamos-una-fortaleza-homelab-v1.0/"
+                hreflang="is"
+                href="https://veldi.net/is/faerslur/byggjum-virki-homelab-v1.0/"
                 />
   </url><url>
     <loc>https://veldi.net/es/etiquetas/</loc>
@@ -66,13 +66,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="is"
-                href="https://veldi.net/is/togg/"
+                hreflang="es"
+                href="https://veldi.net/es/etiquetas/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="es"
-                href="https://veldi.net/es/etiquetas/"
+                hreflang="is"
+                href="https://veldi.net/is/togg/"
                 />
   </url><url>
     <loc>https://veldi.net/es/etiquetas/homelab/</loc>
@@ -85,13 +85,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="is"
-                href="https://veldi.net/is/togg/homelab/"
+                hreflang="es"
+                href="https://veldi.net/es/etiquetas/homelab/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="es"
-                href="https://veldi.net/es/etiquetas/homelab/"
+                hreflang="is"
+                href="https://veldi.net/is/togg/homelab/"
                 />
   </url><url>
     <loc>https://veldi.net/es/etiquetas/openbsd/</loc>
@@ -104,13 +104,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="is"
-                href="https://veldi.net/is/togg/openbsd/"
+                hreflang="es"
+                href="https://veldi.net/es/etiquetas/openbsd/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="es"
-                href="https://veldi.net/es/etiquetas/openbsd/"
+                hreflang="is"
+                href="https://veldi.net/is/togg/openbsd/"
                 />
   </url><url>
     <loc>https://veldi.net/es/etiquetas/openwrt/</loc>
@@ -123,13 +123,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="is"
-                href="https://veldi.net/is/togg/openwrt/"
+                hreflang="es"
+                href="https://veldi.net/es/etiquetas/openwrt/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="es"
-                href="https://veldi.net/es/etiquetas/openwrt/"
+                hreflang="is"
+                href="https://veldi.net/is/togg/openwrt/"
                 />
   </url><url>
     <loc>https://veldi.net/es/postes/</loc>
@@ -141,13 +141,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="is"
-                href="https://veldi.net/is/faerslur/"
+                hreflang="es"
+                href="https://veldi.net/es/postes/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="es"
-                href="https://veldi.net/es/postes/"
+                hreflang="is"
+                href="https://veldi.net/is/faerslur/"
                 />
   </url><url>
     <loc>https://veldi.net/es/etiquetas/red/</loc>
@@ -160,13 +160,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="is"
-                href="https://veldi.net/is/togg/netkerfi/"
+                hreflang="es"
+                href="https://veldi.net/es/etiquetas/red/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="es"
-                href="https://veldi.net/es/etiquetas/red/"
+                hreflang="is"
+                href="https://veldi.net/is/togg/netkerfi/"
                 />
   </url><url>
     <loc>https://veldi.net/es/etiquetas/seguridad/</loc>
@@ -179,13 +179,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="is"
-                href="https://veldi.net/is/togg/%C3%B6ryggi/"
+                hreflang="es"
+                href="https://veldi.net/es/etiquetas/seguridad/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="es"
-                href="https://veldi.net/es/etiquetas/seguridad/"
+                hreflang="is"
+                href="https://veldi.net/is/togg/%C3%B6ryggi/"
                 />
   </url><url>
     <loc>https://veldi.net/es/</loc>
@@ -197,13 +197,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="is"
-                href="https://veldi.net/is/"
+                hreflang="es"
+                href="https://veldi.net/es/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="es"
-                href="https://veldi.net/es/"
+                hreflang="is"
+                href="https://veldi.net/is/"
                 />
   </url><url>
     <loc>https://veldi.net/es/etiquetas/bitcoin/</loc>
@@ -216,13 +216,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="is"
-                href="https://veldi.net/is/togg/bitcoin/"
+                hreflang="es"
+                href="https://veldi.net/es/etiquetas/bitcoin/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="es"
-                href="https://veldi.net/es/etiquetas/bitcoin/"
+                hreflang="is"
+                href="https://veldi.net/is/togg/bitcoin/"
                 />
   </url><url>
     <loc>https://veldi.net/es/etiquetas/c&#43;&#43;/</loc>
@@ -235,13 +235,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="is"
-                href="https://veldi.net/is/togg/c&#43;&#43;/"
+                hreflang="es"
+                href="https://veldi.net/es/etiquetas/c&#43;&#43;/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="es"
-                href="https://veldi.net/es/etiquetas/c&#43;&#43;/"
+                hreflang="is"
+                href="https://veldi.net/is/togg/c&#43;&#43;/"
                 />
   </url><url>
     <loc>https://veldi.net/es/etiquetas/hugo/</loc>
@@ -254,13 +254,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="is"
-                href="https://veldi.net/is/togg/hugo/"
+                hreflang="es"
+                href="https://veldi.net/es/etiquetas/hugo/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="es"
-                href="https://veldi.net/es/etiquetas/hugo/"
+                hreflang="is"
+                href="https://veldi.net/is/togg/hugo/"
                 />
   </url><url>
     <loc>https://veldi.net/es/etiquetas/lightning/</loc>
@@ -273,13 +273,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="is"
-                href="https://veldi.net/is/togg/lightning/"
+                hreflang="es"
+                href="https://veldi.net/es/etiquetas/lightning/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="es"
-                href="https://veldi.net/es/etiquetas/lightning/"
+                hreflang="is"
+                href="https://veldi.net/is/togg/lightning/"
                 />
   </url><url>
     <loc>https://veldi.net/es/etiquetas/nostr/</loc>
@@ -292,13 +292,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="is"
-                href="https://veldi.net/is/togg/nostr/"
+                hreflang="es"
+                href="https://veldi.net/es/etiquetas/nostr/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="es"
-                href="https://veldi.net/es/etiquetas/nostr/"
+                hreflang="is"
+                href="https://veldi.net/is/togg/nostr/"
                 />
   </url><url>
     <loc>https://veldi.net/es/categorias/novedad/</loc>
@@ -311,13 +311,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="is"
-                href="https://veldi.net/is/flokkar/t%C3%AD%C3%B0indi/"
+                hreflang="es"
+                href="https://veldi.net/es/categorias/novedad/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="es"
-                href="https://veldi.net/es/categorias/novedad/"
+                hreflang="is"
+                href="https://veldi.net/is/flokkar/t%C3%AD%C3%B0indi/"
                 />
   </url><url>
     <loc>https://veldi.net/es/postes/note1w8z82fwpgkq5k6pukxq8qkqmh4nefcw6wdxzpvqjg2y9azdgdkzsgg0rw3/</loc>
@@ -330,13 +330,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="is"
-                href="https://veldi.net/is/faerslur/note1ka6qkj6ulf4qlr3suwl2eu7jhx773m5eff4fcrsukwaymy3qwpjqtg6hxr/"
+                hreflang="es"
+                href="https://veldi.net/es/postes/note1w8z82fwpgkq5k6pukxq8qkqmh4nefcw6wdxzpvqjg2y9azdgdkzsgg0rw3/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="es"
-                href="https://veldi.net/es/postes/note1w8z82fwpgkq5k6pukxq8qkqmh4nefcw6wdxzpvqjg2y9azdgdkzsgg0rw3/"
+                hreflang="is"
+                href="https://veldi.net/is/faerslur/note1ka6qkj6ulf4qlr3suwl2eu7jhx773m5eff4fcrsukwaymy3qwpjqtg6hxr/"
                 />
   </url><url>
     <loc>https://veldi.net/es/etiquetas/programaci%C3%B3n/</loc>
@@ -349,13 +349,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="is"
-                href="https://veldi.net/is/togg/forritun/"
+                hreflang="es"
+                href="https://veldi.net/es/etiquetas/programaci%C3%B3n/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="es"
-                href="https://veldi.net/es/etiquetas/programaci%C3%B3n/"
+                hreflang="is"
+                href="https://veldi.net/is/togg/forritun/"
                 />
   </url><url>
     <loc>https://veldi.net/es/etiquetas/rust/</loc>
@@ -368,13 +368,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="is"
-                href="https://veldi.net/is/togg/rust/"
+                hreflang="es"
+                href="https://veldi.net/es/etiquetas/rust/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="es"
-                href="https://veldi.net/es/etiquetas/rust/"
+                hreflang="is"
+                href="https://veldi.net/is/togg/rust/"
                 />
   </url><url>
     <loc>https://veldi.net/es/etiquetas/shell/</loc>
@@ -387,13 +387,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="is"
-                href="https://veldi.net/is/togg/shell/"
+                hreflang="es"
+                href="https://veldi.net/es/etiquetas/shell/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="es"
-                href="https://veldi.net/es/etiquetas/shell/"
+                hreflang="is"
+                href="https://veldi.net/is/togg/shell/"
                 />
   </url><url>
     <loc>https://veldi.net/es/etiquetas/softwarelibre/</loc>
@@ -406,13 +406,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="is"
-                href="https://veldi.net/is/togg/frj%C3%A1lshugb%C3%BAna%C3%B0ur/"
+                hreflang="es"
+                href="https://veldi.net/es/etiquetas/softwarelibre/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="es"
-                href="https://veldi.net/es/etiquetas/softwarelibre/"
+                hreflang="is"
+                href="https://veldi.net/is/togg/frj%C3%A1lshugb%C3%BAna%C3%B0ur/"
                 />
   </url><url>
     <loc>https://veldi.net/es/postes/note1200n59ed5xurkhjs4sqrac3cw6h2excuk26ahy7vl3c3f85r8u6qls8mzj/</loc>
@@ -425,13 +425,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="is"
-                href="https://veldi.net/is/faerslur/note1mtfnk2wpdq5r7wz99ay9pkytx78pylvyasfm66hc5dcn0p4aqsfq7kh609/"
+                hreflang="es"
+                href="https://veldi.net/es/postes/note1200n59ed5xurkhjs4sqrac3cw6h2excuk26ahy7vl3c3f85r8u6qls8mzj/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="es"
-                href="https://veldi.net/es/postes/note1200n59ed5xurkhjs4sqrac3cw6h2excuk26ahy7vl3c3f85r8u6qls8mzj/"
+                hreflang="is"
+                href="https://veldi.net/is/faerslur/note1mtfnk2wpdq5r7wz99ay9pkytx78pylvyasfm66hc5dcn0p4aqsfq7kh609/"
                 />
   </url><url>
     <loc>https://veldi.net/es/etiquetas/raspberrypi/</loc>
@@ -444,13 +444,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="is"
-                href="https://veldi.net/is/togg/raspberrypi/"
+                hreflang="es"
+                href="https://veldi.net/es/etiquetas/raspberrypi/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="es"
-                href="https://veldi.net/es/etiquetas/raspberrypi/"
+                hreflang="is"
+                href="https://veldi.net/is/togg/raspberrypi/"
                 />
   </url><url>
     <loc>https://veldi.net/es/postes/note1rc74w36nwrzzufkaaup8xgn2vs42anr5zq20zf70r6c52xfpsm7qsn4q4m/</loc>
@@ -463,13 +463,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="is"
-                href="https://veldi.net/is/faerslur/note13h4vdn5s6xrnk2psf0s3t965zmhr5cdx6q7jfqwlvrdlkr00quusgswtlh/"
+                hreflang="es"
+                href="https://veldi.net/es/postes/note1rc74w36nwrzzufkaaup8xgn2vs42anr5zq20zf70r6c52xfpsm7qsn4q4m/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="es"
-                href="https://veldi.net/es/postes/note1rc74w36nwrzzufkaaup8xgn2vs42anr5zq20zf70r6c52xfpsm7qsn4q4m/"
+                hreflang="is"
+                href="https://veldi.net/is/faerslur/note13h4vdn5s6xrnk2psf0s3t965zmhr5cdx6q7jfqwlvrdlkr00quusgswtlh/"
                 />
   </url><url>
     <loc>https://veldi.net/es/postes/note1l6qvz6mturxr529msatlkk3mh37czj4q0tck6pjgsllnfql2asssa7tl9z/</loc>
@@ -482,13 +482,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="is"
-                href="https://veldi.net/is/faerslur/note1kxvm8mcs7hufqs87v6drg5pqw24htttvf07jsq3v846mm3pewueqc559cw/"
+                hreflang="es"
+                href="https://veldi.net/es/postes/note1l6qvz6mturxr529msatlkk3mh37czj4q0tck6pjgsllnfql2asssa7tl9z/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="es"
-                href="https://veldi.net/es/postes/note1l6qvz6mturxr529msatlkk3mh37czj4q0tck6pjgsllnfql2asssa7tl9z/"
+                hreflang="is"
+                href="https://veldi.net/is/faerslur/note1kxvm8mcs7hufqs87v6drg5pqw24htttvf07jsq3v846mm3pewueqc559cw/"
                 />
   </url><url>
     <loc>https://veldi.net/es/postes/note1yzkyt48j589lmrgcqu7vp6suv96ll6q2eh8qw7v5yanr9famrpaqlj5wla/</loc>
@@ -501,13 +501,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="is"
-                href="https://veldi.net/is/faerslur/note1k5jzq4chvdlmyhcxffrwnljhyveslz4h2at0t9tdk06nf9x7cz8s8eqty6/"
+                hreflang="es"
+                href="https://veldi.net/es/postes/note1yzkyt48j589lmrgcqu7vp6suv96ll6q2eh8qw7v5yanr9famrpaqlj5wla/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="es"
-                href="https://veldi.net/es/postes/note1yzkyt48j589lmrgcqu7vp6suv96ll6q2eh8qw7v5yanr9famrpaqlj5wla/"
+                hreflang="is"
+                href="https://veldi.net/is/faerslur/note1k5jzq4chvdlmyhcxffrwnljhyveslz4h2at0t9tdk06nf9x7cz8s8eqty6/"
                 />
   </url><url>
     <loc>https://veldi.net/es/postes/note1n83vnpw6srq0aa230ntd8ujufm3ze8wrnv2yd9pspn2p3vsqklrq8z6ak6/</loc>
@@ -520,13 +520,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="is"
-                href="https://veldi.net/is/faerslur/note1s4ys9qfrswasfqa50tvjrvumzllzrugmm7q5602z9qj5cjymq7qqm4vs7p/"
+                hreflang="es"
+                href="https://veldi.net/es/postes/note1n83vnpw6srq0aa230ntd8ujufm3ze8wrnv2yd9pspn2p3vsqklrq8z6ak6/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="es"
-                href="https://veldi.net/es/postes/note1n83vnpw6srq0aa230ntd8ujufm3ze8wrnv2yd9pspn2p3vsqklrq8z6ak6/"
+                hreflang="is"
+                href="https://veldi.net/is/faerslur/note1s4ys9qfrswasfqa50tvjrvumzllzrugmm7q5602z9qj5cjymq7qqm4vs7p/"
                 />
   </url><url>
     <loc>https://veldi.net/es/etiquetas/gohugo/</loc>
@@ -539,13 +539,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="is"
-                href="https://veldi.net/is/togg/gohugo/"
+                hreflang="es"
+                href="https://veldi.net/es/etiquetas/gohugo/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="es"
-                href="https://veldi.net/es/etiquetas/gohugo/"
+                hreflang="is"
+                href="https://veldi.net/is/togg/gohugo/"
                 />
   </url><url>
     <loc>https://veldi.net/es/postes/note1z24p7jpyq4uaxdklwd4e9utw2txshqma0sc62fr9s960g9xdtteswdc4xy/</loc>
@@ -558,13 +558,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="is"
-                href="https://veldi.net/is/faerslur/note152a36dr4ffddjjddy7w0snh9v205m4eekutefpnx48zda6n2e5rqg62p8m/"
+                hreflang="es"
+                href="https://veldi.net/es/postes/note1z24p7jpyq4uaxdklwd4e9utw2txshqma0sc62fr9s960g9xdtteswdc4xy/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="es"
-                href="https://veldi.net/es/postes/note1z24p7jpyq4uaxdklwd4e9utw2txshqma0sc62fr9s960g9xdtteswdc4xy/"
+                hreflang="is"
+                href="https://veldi.net/is/faerslur/note152a36dr4ffddjjddy7w0snh9v205m4eekutefpnx48zda6n2e5rqg62p8m/"
                 />
   </url><url>
     <loc>https://veldi.net/es/postes/note1s898nxy47upzuysvldz0rrur9232yjpm94dnsxmzpw7gv8vuxm8saxxc5u/</loc>
@@ -577,13 +577,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="is"
-                href="https://veldi.net/is/faerslur/note1x45u7a9qpn7akvdll2x0knn95h34hs20sl5gvjs00x388qt80f6qxnke7r/"
+                hreflang="es"
+                href="https://veldi.net/es/postes/note1s898nxy47upzuysvldz0rrur9232yjpm94dnsxmzpw7gv8vuxm8saxxc5u/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="es"
-                href="https://veldi.net/es/postes/note1s898nxy47upzuysvldz0rrur9232yjpm94dnsxmzpw7gv8vuxm8saxxc5u/"
+                hreflang="is"
+                href="https://veldi.net/is/faerslur/note1x45u7a9qpn7akvdll2x0knn95h34hs20sl5gvjs00x388qt80f6qxnke7r/"
                 />
   </url><url>
     <loc>https://veldi.net/es/etiquetas/port%C3%A1til/</loc>
@@ -596,13 +596,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="is"
-                href="https://veldi.net/is/togg/fart%C3%B6lva/"
+                hreflang="es"
+                href="https://veldi.net/es/etiquetas/port%C3%A1til/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="es"
-                href="https://veldi.net/es/etiquetas/port%C3%A1til/"
+                hreflang="is"
+                href="https://veldi.net/is/togg/fart%C3%B6lva/"
                 />
   </url><url>
     <loc>https://veldi.net/es/postes/note19c39d82he8z0xmsc25385ehgmyelszjc3dpj2ywtav9873j8zllqwq3zkx/</loc>
@@ -615,13 +615,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="is"
-                href="https://veldi.net/is/faerslur/note1emj4aa2lke6n0cfu4c9enxy4ujepwlk8tgth05spqh22wq9rdpss4c75cd/"
+                hreflang="es"
+                href="https://veldi.net/es/postes/note19c39d82he8z0xmsc25385ehgmyelszjc3dpj2ywtav9873j8zllqwq3zkx/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="es"
-                href="https://veldi.net/es/postes/note19c39d82he8z0xmsc25385ehgmyelszjc3dpj2ywtav9873j8zllqwq3zkx/"
+                hreflang="is"
+                href="https://veldi.net/is/faerslur/note1emj4aa2lke6n0cfu4c9enxy4ujepwlk8tgth05spqh22wq9rdpss4c75cd/"
                 />
   </url><url>
     <loc>https://veldi.net/es/postes/memorizacion-de-contrasenas-aleatorias-con-pao/</loc>
@@ -634,13 +634,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="is"
-                href="https://veldi.net/is/faerslur/handahofskennd-lykilord-a-minnid-med-pao/"
+                hreflang="es"
+                href="https://veldi.net/es/postes/memorizacion-de-contrasenas-aleatorias-con-pao/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="es"
-                href="https://veldi.net/es/postes/memorizacion-de-contrasenas-aleatorias-con-pao/"
+                hreflang="is"
+                href="https://veldi.net/is/faerslur/handahofskennd-lykilord-a-minnid-med-pao/"
                 />
   </url><url>
     <loc>https://veldi.net/es/etiquetas/mnemot%C3%A9cnicas/</loc>
@@ -653,13 +653,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="is"
-                href="https://veldi.net/is/togg/minnist%C3%A6kni/"
+                hreflang="es"
+                href="https://veldi.net/es/etiquetas/mnemot%C3%A9cnicas/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="es"
-                href="https://veldi.net/es/etiquetas/mnemot%C3%A9cnicas/"
+                hreflang="is"
+                href="https://veldi.net/is/togg/minnist%C3%A6kni/"
                 />
   </url><url>
     <loc>https://veldi.net/es/postes/note12wz7ecrhwn05te59fraejguw7n3f25fueghkmcpker9ty2sp66msdkpk9t/</loc>
@@ -672,13 +672,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="is"
-                href="https://veldi.net/is/faerslur/note1q6s964a94rxcp8pruputvj3zt6w0rddxxnszkzcrup8wqsyj0uwqzk7xds/"
+                hreflang="es"
+                href="https://veldi.net/es/postes/note12wz7ecrhwn05te59fraejguw7n3f25fueghkmcpker9ty2sp66msdkpk9t/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="es"
-                href="https://veldi.net/es/postes/note12wz7ecrhwn05te59fraejguw7n3f25fueghkmcpker9ty2sp66msdkpk9t/"
+                hreflang="is"
+                href="https://veldi.net/is/faerslur/note1q6s964a94rxcp8pruputvj3zt6w0rddxxnszkzcrup8wqsyj0uwqzk7xds/"
                 />
   </url><url>
     <loc>https://veldi.net/es/postes/note1xuaph4z9utjck47jzmtyvy939ljfhtwgyly5a5ha0zweyprsh4ass5ktrn/</loc>
@@ -691,13 +691,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="is"
-                href="https://veldi.net/is/faerslur/note13m2u9llunefccghzrzl5yw2v24uf5u2vxt0refy6hsh6pgepda6ss6mqam/"
+                hreflang="es"
+                href="https://veldi.net/es/postes/note1xuaph4z9utjck47jzmtyvy939ljfhtwgyly5a5ha0zweyprsh4ass5ktrn/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="es"
-                href="https://veldi.net/es/postes/note1xuaph4z9utjck47jzmtyvy939ljfhtwgyly5a5ha0zweyprsh4ass5ktrn/"
+                hreflang="is"
+                href="https://veldi.net/is/faerslur/note13m2u9llunefccghzrzl5yw2v24uf5u2vxt0refy6hsh6pgepda6ss6mqam/"
                 />
   </url><url>
     <loc>https://veldi.net/es/postes/note1a2lae26rd5llrqn99p8q8jfpzmkxgt3wf3gctasqyg5gje4tvkeqg6fp03/</loc>
@@ -710,13 +710,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="is"
-                href="https://veldi.net/is/faerslur/note1j7545v6ujhhcfdrje7yn2sgkc6jsmlakkwmzvr3y8597phe84xssfpgzhc/"
+                hreflang="es"
+                href="https://veldi.net/es/postes/note1a2lae26rd5llrqn99p8q8jfpzmkxgt3wf3gctasqyg5gje4tvkeqg6fp03/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="es"
-                href="https://veldi.net/es/postes/note1a2lae26rd5llrqn99p8q8jfpzmkxgt3wf3gctasqyg5gje4tvkeqg6fp03/"
+                hreflang="is"
+                href="https://veldi.net/is/faerslur/note1j7545v6ujhhcfdrje7yn2sgkc6jsmlakkwmzvr3y8597phe84xssfpgzhc/"
                 />
   </url><url>
     <loc>https://veldi.net/es/postes/note1uwylxxt9cspstup2eulg2zjyjwjrpy42tuwhj04wydp6u37xclzq5l5urf/</loc>
@@ -729,13 +729,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="is"
-                href="https://veldi.net/is/faerslur/note1m5vmqh25nrtlh97vddfnd4pehdp5ltkdygrt8fudww77af2hmzusu2d8av/"
+                hreflang="es"
+                href="https://veldi.net/es/postes/note1uwylxxt9cspstup2eulg2zjyjwjrpy42tuwhj04wydp6u37xclzq5l5urf/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="es"
-                href="https://veldi.net/es/postes/note1uwylxxt9cspstup2eulg2zjyjwjrpy42tuwhj04wydp6u37xclzq5l5urf/"
+                hreflang="is"
+                href="https://veldi.net/is/faerslur/note1m5vmqh25nrtlh97vddfnd4pehdp5ltkdygrt8fudww77af2hmzusu2d8av/"
                 />
   </url><url>
     <loc>https://veldi.net/es/postes/software-libre-es-numero-uno/</loc>
@@ -748,13 +748,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="is"
-                href="https://veldi.net/is/faerslur/frjals-hugbunadur-er-numer-eitt/"
+                hreflang="es"
+                href="https://veldi.net/es/postes/software-libre-es-numero-uno/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="es"
-                href="https://veldi.net/es/postes/software-libre-es-numero-uno/"
+                hreflang="is"
+                href="https://veldi.net/is/faerslur/frjals-hugbunadur-er-numer-eitt/"
                 />
   </url><url>
     <loc>https://veldi.net/es/categorias/nota/</loc>
@@ -765,13 +765,13 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="is"
-                href="https://veldi.net/is/flokkar/postur/"
+                hreflang="es"
+                href="https://veldi.net/es/categorias/nota/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="es"
-                href="https://veldi.net/es/categorias/nota/"
+                hreflang="is"
+                href="https://veldi.net/is/flokkar/postur/"
                 />
   </url>
 </urlset>
