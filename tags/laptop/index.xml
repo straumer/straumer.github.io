@@ -14,14 +14,14 @@
 		
 			<atom:link href="https://veldi.net/tags/laptop/index.xml" rel="self" type="application/rss+xml" />
 			<item>
-				<title>Update: 2024-11-25</title>
+				<title>Update</title>
 				<link>https://veldi.net/posts/note19w6r6fawh52pj5lfr0wy99hgmukwpct0jul2pdyht84vnrzyqpcq8vppzm/</link>
 				<pubDate>Mon, 25 Nov 2024 00:00:00 +0000</pubDate>
 				<guid>https://veldi.net/posts/note19w6r6fawh52pj5lfr0wy99hgmukwpct0jul2pdyht84vnrzyqpcq8vppzm/</guid>
 				<description>&lt;p&gt;Following up on my update from a month ago, I ended up getting one of those V54 NovaCustom laptops: &lt;a href=&#34;https://novacustom.com/product/v54-series/&#34; title=&#34;&#34;&gt;https://novacustom.com/product/v54-series/&lt;/a&gt;. I had 4 possible OSes in mind for this laptop, ordered by priority as OpenBSD &amp;gt; Void Linux &amp;gt; Parabola Linux &amp;gt; Archlinux. The hardware is newer than that of NV41, so there was a good chance some of those OSes wouldn&amp;rsquo;t run on it, but I was sure at least Archlinux would, which I consider good enough until the others catch up. The OpenBSD installer froze on startup and Void and Parabola have their officially supported kernel versions below the required version of 6.9, so Archlinux, which I&amp;rsquo;ve used since 2011 is the choice for now.&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>Update: 2024-10-28</title>
+				<title>Update</title>
 				<link>https://veldi.net/posts/note18uk5vzf4varqqtz99f529zjhhsc0ydy9jqv0fmxghxy8v3gt50yqc0qdtj/</link>
 				<pubDate>Mon, 28 Oct 2024 00:00:00 +0000</pubDate>
 				<guid>https://veldi.net/posts/note18uk5vzf4varqqtz99f529zjhhsc0ydy9jqv0fmxghxy8v3gt50yqc0qdtj/</guid>

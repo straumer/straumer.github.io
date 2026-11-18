@@ -14,14 +14,14 @@
 		
 			<atom:link href="https://veldi.net/is/togg/fart%C3%B6lva/index.xml" rel="self" type="application/rss+xml" />
 			<item>
-				<title>Tíðindi: 2024-11-25</title>
+				<title>Tíðindi</title>
 				<link>https://veldi.net/is/faerslur/note1x45u7a9qpn7akvdll2x0knn95h34hs20sl5gvjs00x388qt80f6qxnke7r/</link>
 				<pubDate>Mon, 25 Nov 2024 00:00:00 +0000</pubDate>
 				<guid>https://veldi.net/is/faerslur/note1x45u7a9qpn7akvdll2x0knn95h34hs20sl5gvjs00x388qt80f6qxnke7r/</guid>
 				<description>&lt;p&gt;Haldandi áfram með póstinn minn frá síðasta mánuði, þá endaði ég með eina V54 NovaCustom fartölvu: &lt;a href=&#34;https://novacustom.com/product/v54-series/&#34; title=&#34;&#34;&gt;https://novacustom.com/product/v54-series/&lt;/a&gt;. Ég hafði 4 möguleg stýrikerfi í huga fyrir hana, í forgangsröð OpenBSD &amp;gt; Void Linux &amp;gt; Parabola Linux &amp;gt; Archlinux. Vélbúnaðurinn er nýrri en hjá NV41, þannig það var góður möguleiki á því að einhver þessarra stýrikerfa myndu ekki keyra á honum, en ég var viss um að Archlinux myndi gera það sem mér finnst ásættanlegt val þangað hin eru tilbúin. Uppsetningin á OpenBSD fraus og kjarnar Void og Parabola eru ekki enn komnir í útgáfu 6.9 eða hærra, þannig Archlinux sem ég hef notað síðan 2011 er valið í bili.&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>Tíðindi: 2024-10-28</title>
+				<title>Tíðindi</title>
 				<link>https://veldi.net/is/faerslur/note1q6s964a94rxcp8pruputvj3zt6w0rddxxnszkzcrup8wqsyj0uwqzk7xds/</link>
 				<pubDate>Mon, 28 Oct 2024 00:00:00 +0000</pubDate>
 				<guid>https://veldi.net/is/faerslur/note1q6s964a94rxcp8pruputvj3zt6w0rddxxnszkzcrup8wqsyj0uwqzk7xds/</guid>

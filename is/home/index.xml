@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Homes on veldi</title>
+		<link>https://veldi.net/is/home/</link>
+		<description>Recent content in Homes on veldi</description>
+		<generator>Hugo</generator>
+		<language>is</language>
+		
+		
+		
+		
+			<atom:link href="https://veldi.net/is/home/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Maðurinn á bakvið</title>
+				<link>https://veldi.net/is/home/person/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://veldi.net/is/home/person/</guid>
+				<description>&lt;p&gt;Matthías hefur unnið í þónokkur ár við vefkerfi og hugbúnað hjá hinu opinbera, í fjarskiptageiranum, nýsköpunarverkefnum á sviði rafmynta og uppsetningu netviðskiptakerfa. Hann er mikill fylgjandi lífssýnar dulmálspönksins á upplýsingatæknisviðinu og deilir stundum frjálsum hugbúnaðartólum sem hann hefur gert. Þú getur séð meira um hann &lt;a href=&#34;https://veldi.net/is/reikningar/npub1wukm87rrl4jh680jk0h0ceup27z2dpa0y9kwl4dvpa8g2696dz6qauayfa/&#34; title=&#34;&#34;&gt;hér&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>UT þjónusta</title>
+				<link>https://veldi.net/is/home/hero/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://veldi.net/is/home/hero/</guid>
+				<description>&lt;p&gt;Veldi útvegar UT þjónustu fyrir nýsköpunarverkefni og fyrirtæki á sviðum allt frá net- og kerfisstjórnun til vef- og hugbúnaðarþróunar. Þar sem fólk lætur sig núna varða meira en nokkurntíman stjórn á sínu stafræna lífi, þá getur Veldi hjálpað með að byggja upp traust notenda með því að hanna kerfi eftir lífssýn dulmálspönksins og að gera þau auðveld í notkun. Til að vita meira um hvernig Veldi getur hjálpað þér, hafðu samband undir nafni eða valnefni:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Verkfærakassi</title>
+				<link>https://veldi.net/is/home/toolbox/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://veldi.net/is/home/toolbox/</guid>
+				<description>&lt;p&gt;Since Veldi prioritizes security by default, OpenBSD is the first choice of an operating system where solutions run. Generally the more complex features that you require, the more security compromises need to be made, so the next choice is normally FreeBSD and then GNU/Linux, which can still be made quite secure. Veldi tries to make the solution compatible with any of these and other Unix-like OSs for easy porting should circumstances change. In the case of embedded systems, a similar prioritization strategy applies for picking components.&lt;/p&gt;&#xA;&lt;p&gt;Decentralization of power into the hands of those willing to assume the responsibility has historically brought great prosperity. On the Internet, this process of decentralization has shown itself to be persistent and ongoing, and poses a long-term risk to the relevancy of businesses and governments who ignore it. Veldi designs solutions that eliminates this risk by default. For example if a financial or consensus layer is needed, Bitcoin is a good first choice. In the case of needing structured multiparty communications, Nostr could work. Compatibility with traditional financial layers and communication protocols can then be added on top.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Örugg og prívat samskipti er vaninn</title>
+				<link>https://veldi.net/is/home/communication/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://veldi.net/is/home/communication/</guid>
+				<description>&lt;p&gt;Hjá Veldi er djúp samkennd fyrir þörf viðskiptavina á öryggi og persónuvernd í samskiptum okkar. Það er auðvelt að hika við að notfæra sér valdið til þess vegna ótta við að því verði tekið sem óþarfa óþægindum og að við verðum dæmd sem sérvitringar. Hjá Veldi er hinsvegar venjulegt að haga samskiptum þannig og er það til gagns á eftirfarandi vegu:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Hægt er að hafa samband við Veldi nafnlaust eða undir valnefni.&lt;/li&gt;&#xA;&lt;li&gt;Samskiptum okkar er haldið prívat á milli okkar án þess að þurfa að treysta þriðja aðila sem getur fylgst með.&lt;/li&gt;&#xA;&lt;li&gt;Þróun lausna er algerlega innanhúss í laumuham þar sem jafnvel prufur og demó eru aðgengileg á prívat hátt.&lt;/li&gt;&#xA;&lt;li&gt;Hægt er að nota greiðsluleiðir sem virða persónuvernd eins og t.d. Bitamynt.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Á meðan samband okkar þróast og samkvæmt kringumstæðum, stig trausts og annarra atriða, þá er hægt að deila frekari upplýsingum ef vilji er fyrir hendi. Að hafa samskipti með símtali eða myndsímtali og undir eigin nafni er einnig fullkomlega í lagi, og er nauðsynlegt fyrir sumar týpur samvinnu. Þitt er valið.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

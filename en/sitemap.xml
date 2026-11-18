@@ -12,30 +12,12 @@
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="https://veldi.net/es/categorias/articulo/"
+                href="https://veldi.net/es/categories/article/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="is"
                 href="https://veldi.net/is/flokkar/grein/"
-                />
-  </url><url>
-    <loc>https://veldi.net/categories/</loc>
-    <lastmod>2026-07-17T15:17:45+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-us"
-                href="https://veldi.net/categories/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="es"
-                href="https://veldi.net/es/categorias/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="is"
-                href="https://veldi.net/is/flokkar/"
                 />
   </url><url>
     <loc>https://veldi.net/tags/homelab/</loc>
@@ -73,6 +55,25 @@
                 rel="alternate"
                 hreflang="is"
                 href="https://veldi.net/is/faerslur/byggjum-virki-homelab-v1.0/"
+                />
+  </url><url>
+    <loc>https://veldi.net/accounts/npub1wukm87rrl4jh680jk0h0ceup27z2dpa0y9kwl4dvpa8g2696dz6qauayfa/</loc>
+    <lastmod>2026-07-17T15:17:45+00:00</lastmod>
+    <priority>0</priority>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-us"
+                href="https://veldi.net/accounts/npub1wukm87rrl4jh680jk0h0ceup27z2dpa0y9kwl4dvpa8g2696dz6qauayfa/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="https://veldi.net/es/cuentas/npub1wukm87rrl4jh680jk0h0ceup27z2dpa0y9kwl4dvpa8g2696dz6qauayfa/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="is"
+                href="https://veldi.net/is/reikningar/npub1wukm87rrl4jh680jk0h0ceup27z2dpa0y9kwl4dvpa8g2696dz6qauayfa/"
                 />
   </url><url>
     <loc>https://veldi.net/tags/network/</loc>
@@ -163,24 +164,6 @@
                 rel="alternate"
                 hreflang="is"
                 href="https://veldi.net/is/togg/%C3%B6ryggi/"
-                />
-  </url><url>
-    <loc>https://veldi.net/tags/</loc>
-    <lastmod>2026-07-17T15:17:45+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-us"
-                href="https://veldi.net/tags/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="es"
-                href="https://veldi.net/es/etiquetas/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="is"
-                href="https://veldi.net/is/togg/"
                 />
   </url><url>
     <loc>https://veldi.net/</loc>
