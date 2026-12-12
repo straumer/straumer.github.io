@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
-		<title>Homes on veldi</title>
+		<title>Homes on Veldi</title>
 		<link>https://veldi.net/es/home/</link>
-		<description>Recent content in Homes on veldi</description>
+		<description>Recent content in Homes on Veldi</description>
 		<generator>Hugo</generator>
 		<language>es</language>
 		
@@ -37,7 +37,7 @@
 				<link>https://veldi.net/es/home/hero/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://veldi.net/es/home/hero/</guid>
-				<description>&lt;p&gt;Veldi provee servicios TI a startups y negocios establecidos, en áreas desde el nivel de redes y sistemas hasta desarrollo web y software. Con la gente ya más que nunca preocupados por control sobre sus vidas digitales, Veldi puede ayudar en establecer confianza con usuarios por el desarrollo de sistemas que va con el ethos cypherpunk y haciendolos fáciles y intuitivos para usar. Para saber más sobre cómo Veldi lo puede ayudar a usted, toma contacto bajo un nombre o seudónimo:&lt;/p&gt;</description>
+				<description>&lt;p&gt;Veldi provee servicios TI a startups y negocios establecidos, en áreas desde el nivel de redes y sistemas hasta desarrollo web y software. Con la gente cada vez más expertos en las tecnologias y ya más que nunca preocupados por control sobre sus vidas digitales, Veldi puede ayudar en establecer confianza por el desarrollo de sistemas basados en la seguridad y el cypherpunk y haciendolos fáciles y intuitivos para usar por cualquier persona. Para saber más sobre cómo Veldi lo puede ayudar a usted, toma contacto bajo un nombre o seudónimo:&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>
